@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Katalog SeasonalVibe</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+    <script defer src="js/script.js"></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+          <span class="me-2" style="color: var(--accent)">●</span>SeasonalVibe
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMain"
+          aria-controls="navMain"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="tentang.html">Tentang</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="katalog.html" aria-current="page"
+                >Katalog</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="bayar.html">Bayar</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="kontak.html">Kontak</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center gap-2 ms-lg-3">
+            <button
+              class="btn btn-outline-success btn-sm"
+              type="button"
+              data-theme-toggle
+            >
+              Toggle Dark Mode
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="py-5">
+      <div class="container">
+        <div
+          class="d-flex align-items-end justify-content-between gap-3 flex-wrap mb-4"
+        >
+          <div>
+            <h1 class="fw-bold">Katalog Produk</h1>
+            <p class="text-muted mb-0">
+              Filter berdasarkan musim: Summer / Winter.
+            </p>
+          </div>
+        </div>
+
+        <div class="mb-4">
+          <div
+            class="d-flex flex-wrap gap-2"
+            role="group"
+            aria-label="Filter musim"
+          >
+            <div id="filter-all"></div>
+            <button
+              class="btn btn-outline-success active"
+              type="button"
+              data-filter="all"
+            >
+              Semua
+            </button>
+            <div id="filter-summer"></div>
+            <button
+              class="btn btn-outline-success"
+              type="button"
+              data-filter="summer"
+            >
+              Panas (Musim Panas)
+            </button>
+            <div id="filter-winter"></div>
+            <button
+              class="btn btn-outline-primary"
+              type="button"
+              data-filter="winter"
+            >
+              Dingin (Musim Gugur/Winter)
+            </button>
+          </div>
+        </div>
+
+        <div class="row g-3" id="productsGrid">
+          <!-- 8 produk -->
+          <div
+            class="col-12 col-md-6 col-lg-4"
+            data-category="summer"
+            data-product
+          >
+            <div class="card h-100">
+              <img
+               src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=1200&q=70"
+                class="card-img-top"
+                alt="Summer Dress"
+              />
+              <div class="card-body">
+                <span class="badge text-bg-success">Summer</span>
+                <h5 class="card-title mt-2">Linen Breeze Top</h5>
+                <p class="text-muted mb-1">Rp 189.000</p>
+                <a class="btn btn-success btn-sm w-100" href="bayar.html"
+                  >Beli Sekarang</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-12 col-md-6 col-lg-4"
+            data-category="summer"
+            data-product
+          >
+            <div class="card h-100">
+              <img
+               src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=1200&q=70"
+                class="card-img-top"
+                alt="Summer Dress"
+              />
+              <div class="card-body">
+                <span class="badge text-bg-success">Summer</span>
+                <h5 class="card-title mt-2">Satin Glow Skirt</h5>
+                <p class="text-muted mb-1">Rp 239.000</p>
+                <a class="btn btn-success btn-sm w-100" href="bayar.html"
+                  >Beli Sekarang</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-12 col-md-6 col-lg-4"
+            data-category="summer"
+            data-product
+          >
+            <div class="card h-100">
+              <img
+                src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=1200&q=70"
+                class="card-img-top"
+                alt="Summer Dress"
+              />
+              <div class="card-body">
+                <span class="badge text-bg-success">Summer</span>
+                <h5 class="card-title mt-2">Sunlit Day Dress</h5>
+                <p class="text-muted mb-1">Rp 279.000</p>
+                <a class="btn btn-success btn-sm w-100" href="bayar.html"
+                  >Beli Sekarang</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-12 col-md-6 col-lg-4"
+            data-category="winter"
+            data-product
+          >
+            <div class="card h-100">
+              <img
+               src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=70"
+                class="card-img-top"
+                alt="Wooly Comfort Coat"
+              />
+              <div class="card-body">
+                <span class="badge text-bg-primary">Winter</span>
+                <h5 class="card-title mt-2">Wooly Comfort Coat</h5>
+                <p class="text-muted mb-1">Rp 329.000</p>
+                <a class="btn btn-primary btn-sm w-100" href="bayar.html"
+                  >Beli Sekarang</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-12 col-md-6 col-lg-4"
+            data-category="winter"
+            data-product
+          >
+            <div class="card h-100">
+              <img
+               src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=70"
+                class="card-img-top"
+                alt="Wooly Comfort Coat"
+              />
+              <div class="card-body">
+                <span class="badge text-bg-primary">Winter</span>
+                <h5 class="card-title mt-2">Cozy Hoodie Oversize</h5>
+                <p class="text-muted mb-1">Rp 199.000</p>
+                <a class="btn btn-primary btn-sm w-100" href="bayar.html"
+                  >Beli Sekarang</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-12 col-md-6 col-lg-4"
+            data-category="winter"
+            data-product
+          >
+            <div class="card h-100">
+              <img
+                src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=70"
+                class="card-img-top"
+                alt="Wooly Comfort Coat"
+              />
+              <div class="card-body">
+                <span class="badge text-bg-primary">Winter</span>
+                <h5 class="card-title mt-2">Knit Sweater Soft</h5>
+                <p class="text-muted mb-1">Rp 219.000</p>
+                <a class="btn btn-primary btn-sm w-100" href="bayar.html"
+                  >Beli Sekarang</a
+                >
+              </div>
+            </div>
+          </div>
+
+        <div class="mt-4 text-center text-muted" style="font-size: 0.95rem">
+          Catatan: klik “Beli Sekarang” untuk simulasi pemesanan via WhatsApp.
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer py-4">
+      <div class="container">
+        <div class="row g-3 align-items-center">
+          <div class="col-12 col-md-6">
+            <div class="fw-semibold">
+              © <span id="year"></span> SeasonalVibe
+            </div>
+            <div class="text-muted" style="font-size: 0.95rem">
+              Fashion berbasis musim untuk mood yang berubah.
+            </div>
+          </div>
+          <div class="col-12 col-md-6 text-md-end">
+            <div
+              class="d-flex gap-2 justify-content-start justify-content-md-end"
+            >
+              <a
+                class="btn btn-sm btn-outline-success"
+                href="#"
+                aria-label="Instagram"
+                >Instagram</a
+              >
+              <a
+                class="btn btn-sm btn-outline-success"
+                href="#"
+                aria-label="TikTok"
+                >TikTok</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="mt-3">
+          <div class="row g-2 align-items-center">
+            <div class="col-12 col-md-4">
+              <div class="fw-semibold mb-1">Newsletter</div>
+              <div class="text-muted" style="font-size: 0.95rem">
+                Dapatkan update koleksi terbaru.
+              </div>
+            </div>
+            <div class="col-12 col-md-8">
+              <form class="row g-2" onsubmit="event.preventDefault()">
+                <div class="col-12 col-sm-8">
+                  <input
+                    class="form-control"
+                    type="email"
+                    placeholder="email@kamu.com"
+                    required
+                  />
+                </div>
+                <div class="col-12 col-sm-4">
+                  <button class="btn btn-success w-100" type="submit">
+                    Daftar
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // If user opens with hash for filter, auto-activate
+      window.addEventListener("DOMContentLoaded", () => {
+        const hash = (location.hash || "").toLowerCase();
+        if (hash === "#filter-summer") {
+          const btn = document.querySelector('[data-filter="summer"]');
+          if (btn) btn.click();
+        }
+        if (hash === "#filter-winter") {
+          const btn = document.querySelector('[data-filter="winter"]');
+          if (btn) btn.click();
+        }
+      });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
